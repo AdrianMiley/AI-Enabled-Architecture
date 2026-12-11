@@ -1,3 +1,7 @@
+---
+title: Untitled
+parent: Unpublished
+---
 As an architect and tech leader, the value I bring to the engineering process has long since stopped being typing code. It’s:
 
 • Translating business requirements into coherent systems

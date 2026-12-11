@@ -1,7 +1,7 @@
 ---
 title: Scalable Solutions
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 6
 ---
 #   Scalable Solutions

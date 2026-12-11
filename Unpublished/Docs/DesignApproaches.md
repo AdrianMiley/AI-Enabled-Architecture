@@ -1,3 +1,7 @@
+---
+title: Untitled
+parent: Unpublished
+---
 #   Suitable Approaches
 
 When I first got into Information Technology, way back in the mists of time (the 1980s), most application development was focussed on Structured Systems Analysis and Design and, I hate to say it, Big Up-Front Design building Monolithic Applications.

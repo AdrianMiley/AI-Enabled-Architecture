@@ -1,6 +1,8 @@
 ---
 title: Architecture As Code
-description: Treating architecture definitions as executable artifacts
+parent: Principles
+layout: default
+nav_order: 0
 ---
 
 #   Architecture As Code
@@ -23,4 +25,3 @@ Key aspects of Architecture as Code include:
 
 Benefits include faster, more accurate, and more consistent architectural changes across development lifecycles, and improved collaboration between developers and architects.
 
-[Back](../../index.md) [Home](../../index.md)

@@ -1,7 +1,7 @@
 ---
 title: Prioritizing People
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 2
 ---
 #   Prioritizing People

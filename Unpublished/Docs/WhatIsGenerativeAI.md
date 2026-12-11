@@ -1,3 +1,7 @@
+---
+title: What Is Architecture
+parent: Unpublished
+---
 #   What is Generative AI?
 
 ... and why should architects care about it?

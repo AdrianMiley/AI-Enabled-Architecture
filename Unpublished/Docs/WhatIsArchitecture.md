@@ -1,6 +1,6 @@
 ---
 title: What Is Architecture
-description:  
+parent: Unpublished
 ---
 #   What Is "Architecture"
 

@@ -1,3 +1,7 @@
+---
+title: Untitled
+parent: Unpublished
+---
 What is the difference between Architecture and Design?
 This is a question that I am regularly asked and is often the subject of great debate within the Information Technology community.
 My colleague, Simon Watts, recently wrote an article titled “What is I.T. Architecture?” in which he concluded that architecture is simply the collection of principles and operational requirements that are being applied to a business in order to solve and govern its strategic data processing requirements.

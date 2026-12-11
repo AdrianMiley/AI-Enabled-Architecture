@@ -1,7 +1,7 @@
 ---
 title: Just Good Enough
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 10
 ---
 #   Just Good Enough

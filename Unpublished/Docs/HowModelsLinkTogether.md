@@ -1,3 +1,7 @@
+---
+title: Untitled
+parent: Unpublished
+---
 ##  Namespace Organization
 
 ```mermaid

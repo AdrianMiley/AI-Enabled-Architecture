@@ -1,6 +1,8 @@
 ---
 title: Identification
-description: Principles for identifying elements and entities
+parent: Principles
+layout: default
+nav_order: 0
 ---
 
 #   Element Identification
@@ -182,6 +184,3 @@ myDomain/party/individual
 ####    Relative Fully Qualified Name
 
 ####    FQN Aliases
-
-
-[Back](../../index.md) [Home](../../index.md)

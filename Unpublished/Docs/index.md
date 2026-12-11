@@ -1,4 +1,8 @@
 ---
+title: Untitled
+parent: Unpublished
+---
+---
 title: Architecture Articles
 description: A collection of articles about various aspects of Architecture
 children : 

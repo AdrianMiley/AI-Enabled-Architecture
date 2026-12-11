@@ -1,5 +1,6 @@
 ---
 title: Enumerated Values
+parent: Unpublished
 ---
 
 This is a topic that regularly comes up in discussions about data modelling and the use of "Enumerated Values" or "Enumerations" in a data model.

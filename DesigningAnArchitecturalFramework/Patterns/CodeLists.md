@@ -1,6 +1,8 @@
 ---
 title: Code Lists
-description: Domain and enumerated values management
+parent: Patterns
+layout: default
+nav_order: 0
 ---
 
 #   Code Lists

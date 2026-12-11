@@ -1,6 +1,8 @@
 ---
 title: Versioned Over Time
-description: Maintain multiple versions for traceability and history
+parent: Principles
+layout: default
+nav_order: 0
 ---
 
 #   Versioned Over Time
@@ -10,4 +12,3 @@ A principle that emphasizes the importance of maintaining multiple versions of d
 Versioning allows for the tracking of changes, updates, and modifications, providing a clear history of how an item has evolved. 
 It enables collaboration among multiple contributors by allowing them to work on different versions simultaneously without overwriting each other's changes.
 
-[Back](../../index.md) [Home](../../index.md)

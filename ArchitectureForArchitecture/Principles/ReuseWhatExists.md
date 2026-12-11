@@ -1,10 +1,11 @@
 ---
 title: Reuse What Exists
-description: Prefer reusing existing artefacts and libraries when appropriate
+parent: Principles
+layout: default
+nav_order: 0
 ---
 
 #   Reuse What Exists
 
 _Content to be added._
 
-[Back](../../index.md) [Home](../../index.md)

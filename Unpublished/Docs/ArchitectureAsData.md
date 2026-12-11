@@ -1,3 +1,7 @@
+---
+title: Untitled
+parent: Unpublished
+---
 "Architecture as Data" is
 a concept that reimagines the built environment, software structures, and organisational workflows not as static physical or logical entities, but as dynamic, quantifiable, and programmable information.
 

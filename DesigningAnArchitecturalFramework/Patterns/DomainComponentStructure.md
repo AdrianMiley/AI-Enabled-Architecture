@@ -1,6 +1,8 @@
 ---
 title: Domain Component Structure
-description: The structure and relationships of domain components
+parent: Patterns
+layout: default
+nav_order: 0
 ---
 
 #   Domain Component Structure

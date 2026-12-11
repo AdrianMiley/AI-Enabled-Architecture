@@ -1,5 +1,6 @@
 ---
 title: Acknowledgements
+parent: Appendices
 layout: default
 nav_order: 2
 ---

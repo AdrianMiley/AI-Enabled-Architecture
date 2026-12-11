@@ -1,6 +1,8 @@
 ---
 title: Rules For Specifications
-description: Derivation of specifications and rules
+parent: Patterns
+layout: default
+nav_order: 0
 ---
 
 #   Rules For Specifications

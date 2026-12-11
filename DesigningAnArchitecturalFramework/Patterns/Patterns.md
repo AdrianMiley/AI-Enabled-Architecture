@@ -1,8 +1,9 @@
 ---
 title: Patterns
-description: Use of Patterns in Architecture
+parent: Designing An Architectural Framework
+layout: default
+nav_order: 0
 ---
-
 #   Patterns
 
 ##  Motivation

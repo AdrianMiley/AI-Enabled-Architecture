@@ -1,7 +1,7 @@
 ---
 title: Minimized Maintenance
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 5
 ---
 #   Minimized Maintenance

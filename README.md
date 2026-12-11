@@ -36,7 +36,7 @@ These are the main directories and their descriptions:
 
 | Directory                         | Description                                                              |
 |-----------------------------------|--------------------------------------------------------------------------|
-| [Patterns](ObjectiveArchitecture/Patterns/PatternsSummary.md)     | reusable solutions to common architecture problems                       |
+| [Patterns](DesigningAnArchitecturalFramework/Patterns/Patterns.md)     | reusable solutions to common architecture problems                       |
 | [Practices](ArchitectureForArchitecture/Practices/Practices.md)   | good behaviour                                                           |
 | [Principles](ArchitectureForArchitecture/Principles/Principles.md) | guiding rules and best practices for architecture development            |
 | [Processes](ArchitectureForArchitecture/Processes/Processes.md)   | different activities and tasks performed during the architecture process |

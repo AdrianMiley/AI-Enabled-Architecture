@@ -1,6 +1,6 @@
 ---
 title: Acquisition of Knowledge
-dewscription: Some thoughts on the Process of Learning, Knowledge Repositories and developing the Extelligent Organization.
+parent: Unpublished
 ---
 #   The Acquisition of Knowledge
 

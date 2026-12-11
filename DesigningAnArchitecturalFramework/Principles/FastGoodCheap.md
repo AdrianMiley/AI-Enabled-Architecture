@@ -1,7 +1,7 @@
 ---
 title: Fast, Good, Cheap
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 8
 ---
 #   Fast, Good, Cheap - Pick Any Two

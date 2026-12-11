@@ -1,6 +1,8 @@
 ---
 title: Architecture As Information
-description: Managing Architecture Artefacts as Data
+parent: Principles
+layout: default
+nav_order: 0
 ---
 
 # Architecture As Information

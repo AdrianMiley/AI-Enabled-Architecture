@@ -1,7 +1,7 @@
 ---
 title: Evolution Not Revolution
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 9
 ---
 #   Evolution Not Revolution

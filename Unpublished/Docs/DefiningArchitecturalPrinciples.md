@@ -1,5 +1,6 @@
 ---
 title: Defining Architectural Principles
+parent: Unpublished
 ---
 #   Defining Architectural Principles
 

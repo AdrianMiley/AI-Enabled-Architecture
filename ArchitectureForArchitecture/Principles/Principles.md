@@ -1,6 +1,8 @@
 ---
 title: Principles
-description: Use of Principles of Software Architecture
+parent: Architecture For Architecture
+layout: default
+nav_order: 1
 ---
 #   Principles
 
@@ -20,10 +22,3 @@ Some general principles that can be applied to architecture in general:
 -   **Fail Fast** - Design your system to fail as early as possible when an error occurs. This helps to improve maintainability and reduce the risk of introducing bugs.
 -   **Continuous Integration** - Integrate code changes frequently to catch issues early and ensure that the system remains in a working state. This helps to improve maintainability and reduce the risk of introducing bugs.
 -   **Test-Driven Development (TDD)** - Write tests before writing code to ensure that your code is testable and that you have a clear understanding of the requirements. This helps to improve maintainability and reduce the risk of introducing bugs.    
-
-##  Further Reading
-
--   [ArchitectureAsCode.md](ArchitectureAsCode.md)
--   [ReuseWhatExists.md](ReuseWhatExists.md)
--  [VersionedOverTime.md](VersionedOverTime.md)
--  [Identification.md](Identification.md)

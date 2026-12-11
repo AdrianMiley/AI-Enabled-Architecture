@@ -1,7 +1,7 @@
 ---
 title: Design For Change
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 7
 ---
 #   Design For Change

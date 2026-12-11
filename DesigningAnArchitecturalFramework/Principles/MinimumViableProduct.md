@@ -1,7 +1,7 @@
 ---
 title: Minimum Viable Product
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 14
 ---
 #   Minimum Viable Product (MVP)

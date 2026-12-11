@@ -1,5 +1,6 @@
 ---
 title: The Pillars of Architecture
+parent: Unpublished
 ---
 ##  The Pillars (or P's) of Architecture
 

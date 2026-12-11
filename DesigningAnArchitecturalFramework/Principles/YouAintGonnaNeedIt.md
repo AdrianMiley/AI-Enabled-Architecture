@@ -1,7 +1,7 @@
 ---
 title: You Aint Gonna Need It
 layout: default
-parent: Design Principles
+parent: Principles
 nav_order: 11
 ---
 #   You Aint Gonna Need It (YAGNI)

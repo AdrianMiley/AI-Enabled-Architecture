@@ -1,7 +1,8 @@
 ---
 title: Richly Typed Models
-description: Advantages of rich typing in models
 parent: Practices
+layout: default
+nav_order: 0
 ---
 
 #   Richly Typed Models

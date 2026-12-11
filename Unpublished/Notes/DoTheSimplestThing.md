@@ -1,4 +1,7 @@
-
+---
+title: Untitled
+parent: Unpublished
+---
 “Do The Simplest Thing That Could Possibly Work” is a concept pushed by the Extreme Programming and Agile Development communities.
 
 Note:	When they hear or say “Do The Simplest Thing That Could Possibly Work”, a lot of people really mean:

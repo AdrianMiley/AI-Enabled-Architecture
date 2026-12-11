@@ -1,3 +1,7 @@
+---
+title: Untitled
+parent: Unpublished
+---
 I was having a conversation this morning with one of my kids @Daniel Miley about AI in the workplace.
 
 The thing that worried him was the number of people that just blindly follow whatever the AI tells them to do. These are of course the same people that prior to AI just blindly follow what other people (mostly their managers) told them to do.
