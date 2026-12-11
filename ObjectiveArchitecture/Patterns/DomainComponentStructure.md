@@ -46,4 +46,4 @@ classDiagram
     BusinessEntityDatabase --> BusinessEntityDatabaseSchema : derived from
 ```
 
-[Back](../index.md) [Home](../index.md)
+[Back](../../index.md) [Home](../../index.md)

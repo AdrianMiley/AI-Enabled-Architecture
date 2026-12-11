@@ -19,4 +19,4 @@ The rules are pretty simple and are based on the idea that a specification shoul
 9. **Include acceptance criteria**: Include acceptance criteria alongside the specification to define how the requirements will be tested and validated. This can help to ensure that the requirements are met and that the solution meets the needs of the stakeholders.
 10. **Use version control**: Use version control to track changes to the specification and ensure that everyone is working with the most up-to-date **_agreed_** version. This can help to avoid confusion and ensure that everyone is on the same page.
 
-[Back](../index.md) [Home](../index.md)
+[Back](../../index.md) [Home](../../index.md)
