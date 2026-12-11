@@ -31,7 +31,7 @@ This section provides a complete hierarchical set of links to each distinct page
    1. [Every Thing Is Some Thing]
    2. [Identification]
    3. [Relationships]
-6. [Objective Architecture](DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
+5. [Objective Architecture](DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
    4. [Principles](DesigningAnArchitecturalFramework/Principles/Principles)
       2. [Prioritizing People](DesigningAnArchitecturalFramework/Principles/PrioritizingPeople)
       3. [Sustainable Services](DesigningAnArchitecturalFramework/Principles/SustainableServices)
@@ -46,11 +46,11 @@ This section provides a complete hierarchical set of links to each distinct page
       13. [Keep It Simple, Stupid](DesigningAnArchitecturalFramework/Principles/KeepItSimple)
       14. [Minimum Viable Product](DesigningAnArchitecturalFramework/Principles/MinimumViableProduct)
    5. [Patterns](DesigningAnArchitecturalFramework/Patterns/Patterns)
-7. [Further Thoughts](./FurtherThoughts/FurtherThoughts)
+6. [Further Thoughts](./FurtherThoughts/FurtherThoughts)
    1. [If Not This Then What](./FurtherThoughts/IfNotThis)
    2. [Process Of Learning]
    2. [Books of Knowledge](./FurtherThoughts/BooksOfKnowledge)
-8. [Appendices](./Appendices/AppendicesSummary)
+7. [Appendices](./Appendices/AppendicesSummary)
    1. [Acknowledgements](Appendices/Acknowledgements.md)
    2. [Wikipedia Knowledge Articles](./Appendices/WikipediaKnowledgeArticles)
    3. [Data Sources](./Appendices/DataSources)
