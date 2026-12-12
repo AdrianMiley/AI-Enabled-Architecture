@@ -1,0 +1,126 @@
+---
+title: Principles Of Defining Principles
+parent: Principles
+layout: defauilt
+nav_order: 0
+---
+## The Principles Of Defining Principles
+
+Just forming a statement of intent and calling it an Architectural Principle doesn’t generally lead to a good principle. 
+
+Instead, like most things that require explanation, Principles have a clear set of characteristics that can be objectively defined as being “good” rather than “bad”.
+
+For want of a better phrase these are the Principles of Defining Principles and those described here are the most significant traits.
+
+### Straightforward
+
+There are many that would argue that if the core concept of each Principle cannot be summarized in a single sentence then it is probably too complicated to easily communicate to other people and as a result will be unenforceable. If the principle is difficult to define then how do we expect other people to understand and apply it?  
+
+Although a well-defined Architectural Principle should be summarized in a single sentence or phrase it should also be defined in sufficient  detail for those that would like to explore it further. (No doubt using the Glossary that everyone is now maintaining as a critical communication tool.)
+
+### Unambiguous
+
+An Architectural Principle is to all intents and purposes a rule stipulating a design constraint that has been applied to the proposed architecture and must be true for all artefacts within the architecture.
+
+A memo generally referred to in many industry standards as RFC-2119 "Key words to Indicate Requirement Levels" (see http://www.faqs.org/rfcs/rfc2119.html by Scott Bradner, March-1997,) defines a number of keywords that should be used to categorise requirements, assertions and rules. The (slightly edited) core of the memo defines the following:
+
+The key words "MUST", "MUST NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY" … in this document are to be interpreted as…
+
+1.	MUST - This word mean that the definition is an absolute requirement of the specification.
+2.	MUST NOT - This phrase means that the definition is an absolute prohibition of the specification.
+3.	SHOULD - This word means that there may exist valid reasons in particular circumstances to ignore a particular item.
+4.	SHOULD NOT - This phrase means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful.
+5.	MAY - This word means that an item is truly optional. An implementation which does not include a particular option MUST be prepared to interoperate with another implementation which does include the option. In the same vein an implementation which does include a particular option MUST be prepared to interoperate with another implementation which does not include the option.
+
+These were originally intended to provide definitions for writing Technical Standards and work very well in that area but don’t cover the whole story when defining Architectural Principles.
+
+When stating an Architectural Principle the word "MAY" should never appear because it indicates something that is optional. It is therefore a Design Guideline and the designer will decide whether it will be implemented or not.
+SHOULD and SHOULD NOT are a little more complex because, as stated in RFC-2119, they also appear to indicate conditions that a designer can subsequently ignore and decide not to adhere to the requirements of the statement if they feel they have a good case not to.
+
+However SHOULD logically translates into "MUST … EXCEPT WHERE…" and SHOULD NOT translates into "MUST NOT … EXCEPT WHERE …". In both cases we have an absolute MUST statement coupled with a set of documented "exceptions to the rule". It is the exceptions that are important here and as they are identified must be incorporated into the rule and hence becomes part of the rule.
+
+The absence of the EXCEPT WHERE clause doesn't mean that the Principle must be blindly applied everywhere but does mean that, at the time of drafting the Architectural Principle, there are no known exceptions… but one can always be defined later if and when one is identified.
+
+Each architectural principle therefore translates into a Boolean assertion that is either true or false when applied to the design proposals and deployment plans.
+That certainly meets our "unambiguous" criteria.
+
+Given the above we can conclude that things that MUST be true are objective Architectural Principles because the do not give the Designer any flexibility in approach whereas things that MAY be true are just subjective Design Guidelines.
+
+### Consistent
+
+Hopefully the previous instalment on Definition of Terms will have provided sufficient reasons for why consistency is very important but it’s worth emphasising here. If definitions are not consistent then they cause confusion and conflict which slows progress and in the worse cases will guarantee failure of the architecture because the parts will not fit together properly.
+
+Although it’s not a necessity, the number of principles imposed on a particular architecture should be kept to a minimum because the complexity of the resulting implementation will be proportional to the number of principles. With complexity we also have am increased probability that the principles will become inconsistent with each other.
+
+However even though the principles need to be consistent with each other we do need to ensure that they are not overly prescriptive and allow some flexibility because strict adherence to one principle may require a loose interpretation of another principle.
+
+The set of principles must be expressed in a way that allows a range of non-conflicting interpretations so the words that define a principle also need to be carefully chosen so that there will not be conflicting interpretations.
+
+Finally, Architectural Principles should not be contradictory to the point that adherence to one principle will violate another.
+
+### Appropriate
+
+In order to produce a set of usable Architectural Principle is it is also important to have an understanding of the activities of the business (both current and future plans) and a realistic estimate of the resources that will be available. Defining an Architectural Principle without an understanding of how it will impact the business is a good way to pick a political fight with the business stakeholders.
+
+For example, stating that "All data-items MUST be maintained through a single "Database Of Record" that will be the authoritive source for that data-item." is a sound Architectural Principle to ensure that the minimum of manual effort is put into actual data maintenance and provide consistency across the entire organisation.
+
+However there may be many logistical and regulatory reasons why it is impractical to only have one copy of any data-item and, depending on the organisation, it may be necessary to replicate or distribute some information.
+For example, consider the following scenarios:
+- Some countries may have data protection legislation that restricts what can be done with "personal" data and where it can be stored which, in a global organisation, may make it unfeasible to gather all the personal data together in a single data repository.
+- Or: 	The network latency of both New York, USA and Tokyo, Japan accessing high volatility information stored in the Bangalore, India data centre may cause some business activities to become unsustainable.
+- Or:	Two business divisions want to maintain operational independence for some reason e.g. one of them might be a non-core business and sold-off in the future.
+- Or:	Transaction throughput requirements may require some applications with a high data usage to locally cache data
+- Or:	Some applications may have a significantly different view of the data required for their operation and may want it stored in a transformed "ready to use" state rather than do the transformation every time they access the information.
+
+So, although we start with a single unambiguous Architectural Principle we must always recognise that even the most desirable principles may not be appropriate to our particular business and either ignore the principle or define any exceptions to the rule that may be required.
+
+### Robust
+
+Trying to ensure that the selected principles are robust (i.e. unlikely to break or need to be rescinded later) is a key factor in their selection and definition because the “wrong” principle that doesn’t withstand scrutiny can have a significant impact on the overall success of the project.
+
+Questions we need to consider include:
+- How may technology changes impact the principle?
+  This might seem obvious but everything changes and things change faster in the IT industry than most other places - it's the downside with using technology and employing creative problem-solvers. Being a highly volatile industry we seem to bring out paradigm changes in high-level IT Architecture every 5 years or so.
+  Unfortunately, as someone once opined3 (and I’m para-phrasing), Enterprise Architecture is also on a 5-year cycle from conception to final realisation so there will probably be some sort of major IT shift emerge during that time with the potential to invalidate or make obsolete the architecture.
+  Sometimes there is a foreseeable evolution path such as from Server-based Systems (1-tier)  Client / Server Systems (2-tier)  Message Based Systems (3-tier)  Service-Oriented Systems (N-tier) or from Single Processor  Multi-Processor  Distributed Processing  Grid Processing and if we have a migration path then the principle is supportable.
+  Although it's not possible to predict the next big change in IT Architecture we should still keep an eye on emerging technology and consider whether the desired principle would still be sound.
+- What are the assumptions that have been made in deciding on the principle?
+  A certain US General Schwartzkopf once stated "Assumption is the mother of all f**k-ups". It is certainly the quality of the underlying assumptions that strengthen or weaken any assertion and a false assumption will almost certainly invalidate anything derived from it. Architectural Principles are no different.
+  Consequently assumptions MUST be documented and should be “tested to destruction” as much as possible in order to ensure that the resulting principle stands up to scrutiny.
+- What is the cost of applying the principle?
+  Cost can be measured in many ways other than just money - it can cover "availability of materials", "effort to produce", "time to produce" or any other quantifiable measurement - but however we measure it there is a cost to everything.
+  There are many possible ambitions that look fine on paper but are unworkable once the bean-counters apply the cost / benefit analysis or become unimplementable due to an excessively high start-up cost. This is always worth establishing before significant time and money is spent on producing the architecture.
+  Given that we are always dealing with an unclear future it is not possible5 to be absolutely certain that any of our Architectural Principles will survive the test of time but applying group thought and experience to developing them and asking the right questions can only help.
+
+### Quantifiable
+
+Only define Architectural Principles that can be quantified i.e. where the success criteria can be defined and compared to the actual deployment.
+
+Too often principles are listed that, to say the least, are pretty wishy-washy i.e. statements like “The architecture must be flexible” are not good Architectural Principles because flexibility is unquantifiable so success cannot be measured.
+
+They also need to be “quantifiable” so that the people who have to meet the constraints of the principles know when they have achieved it.
+
+I was once asked in an interview “How would you performance tune a database?”. My answer was “What targets are you trying to achieve and in what order do you want to achieve them?”. I then explained that I could take years “tuning a database” and shaving fractions of a second off of different things - it’s a never ending task and without defined success criteria I would never know when the database was good enough.
+
+The same applies to IT Architecture and Architectural Principles – if the principle is not quantifiable then how will the designers of each sub-domain know when they have done enough work to meet the architectural requirements?
+
+They could do it by negotiation with the Enterprise Architecture team but that would just make compliance a subjective issue based on who you talk to and what they will agree with.
+
+Even worse the Sub-Domain Architect could just decide that they meet the criteria, build the application and then have the arguments over compliance later.
+
+I think most people would agree that this isn’t a good position to be in and it’s much better is to know in advance that the design is “fit for purpose” and not “subject to opinion” when later reviewed for architectural compliance.
+
+### Platform Independent
+
+Enterprise Architecture is probably the one area of IT Architecture where Platform Independence is crucial because of how far up in the clouds it is. It needs to be that high-level in order to make sense of the overall picture of the enterprise.
+
+Being platform independent is a particularly difficult area to be objective about because like-minded people tend to gather together and, being like-minded, will have pretty similar views of the enterprise6 so it may not always be obvious within the group that a particular assertion is platform specific.
+
+For example, stating that "All transactional interactions between domains will be Service-Oriented" is a sound (if possibly undesirable) Architectural Principle but stating that "All transactional interactions between domains will be based on Web Services" is not so sound.
+
+It takes inside knowledge of the IT Standards industry to recognise that Web Services is not a generalised concept but a particular technology and so which will almost certainly become obsolete over time.
+
+Often a principle can be identified as platform specific if it restricts the consumer of the principle to only have one way of solving a problem or forces them to adopt a particular niche technology to the exclusion of any other.
+
+Probably the simplest approach to ensuring that a principle is platform independent is to have it reviewed and challenged by external parties who have no vested interest in the outcome of the review and don’t come from a similar background to the author of the Architectural Principles. Ideally the author shouldn’t even know the reviewer but that might be unfeasible.
+
