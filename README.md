@@ -39,7 +39,7 @@ These are the main directories and their descriptions:
 | [Patterns](DesigningAnArchitecturalFramework/Patterns/Patterns.md)     | reusable solutions to common architecture problems                       |
 | [Practices](ArchitectureForArchitecture/Practices/Practices.md)   | good behaviour                                                           |
 | [Principles](ArchitectureForArchitecture/Principles/Principles.md) | guiding rules and best practices for architecture development            |
-| [Processes](ArchitectureForArchitecture/Processes/Processes.md)   | different activities and tasks performed during the architecture process |
+| [Processes](WhatIsArchitecture/ProcessesPages/Processes.md)   | different activities and tasks performed during the architecture process |
 | [Posts](Unpublished/Docs/index.md)            | Background reading hopefully explaining some of my thinking.             |
 
 [Contributing.md](Contributing.md)

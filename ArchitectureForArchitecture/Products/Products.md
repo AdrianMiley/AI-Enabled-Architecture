@@ -1,5 +1,5 @@
 ---
-title: Patterns 
+title: Products
 parent: Architecture For Architecture
 layout: default
 nav_order: 4

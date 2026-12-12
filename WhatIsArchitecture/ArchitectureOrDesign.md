@@ -1,8 +1,8 @@
 ---
 title: Architecture Or Design?
-parent: Introduction
+parent: What Is Architecture?
 layout: default
-nav_order: 
+nav_order: 1
 ---
 #   Architecture Or Design? 
 
@@ -35,7 +35,7 @@ However there are many reasons why they should be kept separate, including:
 For many people who perform both roles in an environment where the separation isn’t important this is probably an academic discussion but in some cases it may actually be that Architecture and Design must be kept separate for business reasons.
 Consider the following High-Level Architectural view of a particular business sector (covering the UK Energy Performance Certificates marketplace):
 
-![Energy Performance Certificates Overview](EnergyPerformanceCertificatesOverview.png)
+![Energy Performance Certificates Overview](../Introduction/EnergyPerformanceCertificatesOverview.png)
 
 It isn’t the full story of course – there’s a lot of requirements definitions, interface specifications and operational constraints defined behind the scene – but I think is a relatively simple high-level architectural diagram to illustrate a point. It contains all the significant detail required to understand what components will exist in the system but says nothing about how they will be implemented or the tools and technology that will be used.
 In this particular case the separation of Architecture from Design is very, very important because:

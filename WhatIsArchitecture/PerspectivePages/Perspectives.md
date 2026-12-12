@@ -1,8 +1,8 @@
 ---
-title: Patterns 
-parent: Architecture For Architecture
+title: Perspectives
+parent: What Is Architecture?
 layout: default
-nav_order: 0
+nav_order: 3
 ---
 # Perspectives
 

@@ -11,26 +11,38 @@ This section provides a complete hierarchical set of links to each distinct page
 2. [Introduction](./Introduction/IntroductionSummary)
    1. [Before You Start](Introduction/BeforeYouStart) 
    2. [Using Artificial Intelligence](./Introduction/UsingArtficialIntelligence)
-3. [Architecture For Architecture](ArchitectureForArchitecture/ArchitectureForArchitecture)
+3. [What Is Architecture?](WhatIsArchitecture/WhatIsArchitecture)
+   1. [Architecture Or Design?](WhatIsArchitecture/ArchitectureOrDesign)
+   2. [TheArchitectRole](WhatIsArchitecture/ArchitectRole)
+   3. [Perspectives](WhatIsArchitecture/PerspectivePages/Perspectives)
+   4. [Principles](WhatIsArchitecture/PrinciplePages/Principles)
+   5. [Patterns](WhatIsArchitecture/PatternsPages/Patterns)
+   6. [Practices](WhatIsArchitecture/PracticesPages/Practices)
+   7. [Processes](WhatIsArchitecture/ProcessesPages/Processes)
+   8. [Products](WhatIsArchitecture/ProductsPages/Products)
+4. [Architecture For Architecture](ArchitectureForArchitecture/ArchitectureForArchitecture)
    1. [Principles](ArchitectureForArchitecture/Principles/Principles)
       1. [Architecture As Code](ArchitectureForArchitecture/Principles/ArchitectureAsCode)
       2. [Architecture As Data](ArchitectureForArchitecture/Principles/ArchitectureAsData)
+      3. [Architecture As Knowledge](ArchitectureForArchitecture/Principles/ArchitectureAsKnowledge)
       3. [No Breaking Changes](ArchitectureForArchitecture/Principles/NoBreakingChanges)
       4. [Design For Change](ArchitectureForArchitecture/Principles/DesignForChange)
       5. [Reuse What Exists](ArchitectureForArchitecture/Principles/ReuseWhatExists)
       6. [Versioned Over Time](ArchitectureForArchitecture/Principles/VersionedOverTime)
-   2. [Processes](ArchitectureForArchitecture/Processes/Processes)
+   2. [Processes](WhatIsArchitecture/ProcessesPages/Processes.md)
       1. [Impact Analysis](ArchitectureForArchitecture/Processes/ImpactAnalysis)
       2. [Architecture Review](ArchitectureForArchitecture/Processes/ArchitectureReview)
    3. [Practices](ArchitectureForArchitecture/Practices/Practices) 
       1. [Maintaining a Glossary Of Terms]
       3. [Natural Language Specifications]
-   3. [Patterns](ArchitectureForArchitecture/Patterns/Patterns)
+   3. [Patterns](WhatIsArchitecture/PatternsPages/Patterns.md)
    4. [Prompts](ArchitectureForArchitecture/prompts/Prompts)
-4. [Defining a Meta-Model]
-   1. [Every Thing Is Some Thing]
-   2. [Identification]
-   3. [Relationships]
+4. [Developing An Architecture Framework]
+   5. [Defining a Meta-Model]
+      1. [Every Thing Is Some Thing]
+      2. [Identification]
+      3. [Relationships]
+   4. 
 5. [Objective Architecture](DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
    4. [Principles](DesigningAnArchitecturalFramework/Principles/Principles)
       2. [Prioritizing People](DesigningAnArchitecturalFramework/Principles/PrioritizingPeople)

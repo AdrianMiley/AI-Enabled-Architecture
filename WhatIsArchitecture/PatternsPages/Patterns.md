@@ -1,17 +1,21 @@
 ---
 title: Patterns 
-parent: Architecture For Architecture
+parent: What Is Architecture?
 layout: default
-nav_order: 4
+nav_order: 5
 ---
 #   Patterns
 
 ##  What Are Patterns?
 
 The term "Pattern" is usually attributed to Christopher Alexander who, in his co-authored book "A Pattern Language: Towns, Buildings, Constructioni", described the concept of having collections of "patterns", forming a Pattern Language, which can then be combined according to certain rules to provide solutions to larger and more complex problems.
+
 In Information Technology the seminal book on patterns is generally regarded as Design Patterns: Elements of Reusable Object-Oriented Softwareii” which in turn spawned many patterns books covering other areas of IT not to mention many thousands of web-sites on the subject.
+
 However, as that book testifies, pattern-based analysis have been around for thousands of years and defining patterns is the predominant approach taken to capturing essential knowledge in every area of intellectual activity. All knowledge and activity has an underlying pattern. Understanding “Everything” (big “E”, as in “Life, the Universe and Everything”) is about discovering and formulating patterns!
+
 The intent of a Pattern is simply to capture the essence of a solution in a form that can be easily communicated to those who need the knowledge and present the information in a coherent and accessible form reduces the potential for misunderstanding.
+
 A Pattern is any type of model, template, algorithm, equation or artefact that describes a problem and how it may be solved. It can take many different forms ranging from very precise algorithms, such as mathematical equations, that exactly describe a comprehensive solution to a well defined problem through to very abstract patterns describing nebulous concepts such as macro-economic behaviour.
 
 For example, this is a Pattern (an Equation expressed using Algebraic Notation) for calculating the hypotenuse of a right angled triangle:

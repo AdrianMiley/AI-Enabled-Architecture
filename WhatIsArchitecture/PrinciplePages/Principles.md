@@ -1,8 +1,8 @@
 ---
-title: Principles Of Defining Principles
-parent: Principles
+title: Principles
+parent: What Is Architecture?
 layout: defauilt
-nav_order: 0
+nav_order: 4
 ---
 ## The Principles Of Defining Principles
 
