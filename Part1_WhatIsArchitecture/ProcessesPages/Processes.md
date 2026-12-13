@@ -1,10 +1,10 @@
 ---
-title: Processes
+title: What Are Processes?
 parent: What Is Architecture?
 layout: default
 nav_order: 7
 ---
-#   Processes
+#   What Are Processes?
 
 Processes specify an activity that the organization or Application needs to perform in order to achieve a desired outcome. 
 They describe the behavioural aspects that modify or process data.

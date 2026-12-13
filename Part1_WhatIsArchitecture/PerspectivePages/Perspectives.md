@@ -1,10 +1,10 @@
 ---
-title: Perspectives
+title: What Are Perspectives?
 parent: What Is Architecture?
 layout: default
 nav_order: 3
 ---
-# Perspectives
+# What Are Perspectives?
 
 The [Zachman Framework](https://zachman-feac.com/zachman/about-the-zachman-framework) is probably the most widely recognized work focussing almost exclusively on defining a structured way of viewing and defining an enterprise from different perspectives and aspects i.e. it's an Ontology for classifying Artefacts that are created and maintained during the lifecycle of an Organization, Application or System.
 I'll freely admit that I'm a big fan of it if only to start a discussion regarding what needs to be included when designing an Architectural Framework.

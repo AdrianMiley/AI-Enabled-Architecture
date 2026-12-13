@@ -1,10 +1,10 @@
 ---
-title: Products
+title: What Are Products?
 parent: What Is Architecture?
 layout: default
 nav_order: 8
 ---
-#   Products
+#   What Are Products?
 
 **Products** define the various kinds of artifacts and deliverables produced during the architecture process.
 
