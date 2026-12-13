@@ -6,4 +6,4 @@ nav_order: 6
 ---
 #   Practices
 
-Define best practices and quality standards that should be applied to the solution
+Define best practices and quality standards that should be applied to the solution. 

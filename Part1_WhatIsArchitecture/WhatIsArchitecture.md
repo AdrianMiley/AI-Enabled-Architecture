@@ -20,7 +20,7 @@ The intent of ICT Architecture is to prevent this fragmentation by establishing 
 Beyond blueprints and diagrams, modern ICT architecture is also an ongoing practice of decision-making and trade-off management where every architectural choice involves balancing competing quality attributes—such as speed to market versus long-term maintainability, raw performance versus cloud cost, or open flexibility versus strict compliance. 
 
 Architects guide these choices through clear principles, reusable patterns, and collaborative practices like Architecture Decision Records (ADRs) and design reviews. Rather than acting as an ivory-tower bottleneck, effective architecture provides clear guardrails that empower engineering teams to move fast while maintaining system-wide coherence.
-Different architectural roles apply this discipline at varying levels of a[ArchitectRole.md](ArchitectRole.md)nd . 
+Different [Architecture Roles](ArchitectRole.md) apply this discipline at varying levels according too the [Perspective](PerspectivePages/Perspectives) 
 
 Ultimately, good IT architecture is measured by how well it enables an organization to launch new capabilities faster, absorb regulatory or market shifts smoothly, and evolve its technology safely without jeopardizing the entire business whilst things are changing.
 
@@ -31,13 +31,15 @@ There are many Architectural Frameworks, such as The Zachman Framework and The O
 However, many of the artefacts defined in these frameworks are predominantly management activities and the traditional Architects role of setting design patterns and drafting the application framework plays only a small role in this.
 
 As many, many other people have previously noted, IT Architecture is predominantly a collection of rules and patterns that an Architect has applied to solve a particular problem.
-This is the real Architectural Framework and at the root of all these Architecture Frameworks are some common concepts commonly referred to as "_The P's of Architecture_" (it's unclear who first used this term) which are...
+This is the real Architectural Framework and at the root of all these Architecture Frameworks are some common concepts commonly referred to as "_The Pillars or 'P's' 's of Architecture_" (it's unclear who first used this term) which are...
 -  **[Perspectives](PerspectivePages/Perspectives)** - Different views of the architecture from different stakeholder roles
 -  **[Patterns](PatternsPages/Patterns)** define reusable solutions to common architecture problems
 -  **[Principles](PrinciplePages/Principles)** define guiding rules that the developed solution should conform to
 -  **[Practices](PracticesPages/Practices)** define best practices and quality standards that should be applied to the solution
 -  **[Processes](ProcessesPages/Processes)** define the various activities and tasks performed during the architecture process
 -  **[Products](ProductsPages/Products)** define the various kinds of artifacts and deliverables created as outputs from the architecture processes
+
+In the world of AI, particularly Generative-AI, I would now also add "**[Prompts](PromptsPages/Prompts)**" to that list to define standardized instructions that are passed to an AI for completing predefined tasks.  
 
 ##  What Architecture Is Not
 

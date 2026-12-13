@@ -36,10 +36,10 @@ These are the main directories and their descriptions:
 
 | Directory                         | Description                                                              |
 |-----------------------------------|--------------------------------------------------------------------------|
-| [Patterns](DesigningAnArchitecturalFramework/Patterns/Patterns.md)     | reusable solutions to common architecture problems                       |
-| [Practices](ArchitectureForArchitecture/Practices/Practices.md)   | good behaviour                                                           |
-| [Principles](ArchitectureForArchitecture/Principles/Principles.md) | guiding rules and best practices for architecture development            |
-| [Processes](WhatIsArchitecture/ProcessesPages/Processes.md)   | different activities and tasks performed during the architecture process |
+| [Patterns](Part3_DesigningAnArchitecturalFramework/Patterns/Patterns.md)     | reusable solutions to common architecture problems                       |
+| [Practices](Part2_ArchitectureForArchitecture/Practices/Practices.md)   | good behaviour                                                           |
+| [Principles](Part2_ArchitectureForArchitecture/Principles/Principles.md) | guiding rules and best practices for architecture development            |
+| [Processes](Part1_WhatIsArchitecture/ProcessesPages/Processes.md)   | different activities and tasks performed during the architecture process |
 | [Posts](Unpublished/Docs/index.md)            | Background reading hopefully explaining some of my thinking.             |
 
 [Contributing.md](Contributing.md)
