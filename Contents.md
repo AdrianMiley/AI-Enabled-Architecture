@@ -45,7 +45,7 @@ This section provides a complete hierarchical set of links to each distinct page
       2. [Identification]
       3. [Relationships]
    4. 
-5. [Objective Architecture](Part3_DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
+5. [Book Of Knowledge](Part4_BookOfKnowledge/BookOfKnowledge)
    4. [Principles](Part3_DesigningAnArchitecturalFramework/Principles/Principles)
       2. [Prioritizing People](Part3_DesigningAnArchitecturalFramework/Principles/PrioritizingPeople)
       3. [Sustainable Services](Part3_DesigningAnArchitecturalFramework/Principles/SustainableServices)
