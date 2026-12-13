@@ -1,6 +1,6 @@
 ---
 title: Defining Architectural Products
-parent:
+parent: Designing An Architectural Framework
 layout: default
 nav_order:
 ---

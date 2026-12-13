@@ -1,7 +1,7 @@
 ---
 title: What Are Principles?
 parent: What Is Architecture?
-layout: defauilt
+layout: default
 nav_order: 4
 ---
 # What Are Principles?

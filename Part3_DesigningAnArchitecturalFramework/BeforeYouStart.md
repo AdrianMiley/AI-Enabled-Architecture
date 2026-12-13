@@ -1,7 +1,7 @@
 ---
 title: Before You Start
+parent: Designing An Architectural Framework
 layout: default
-parent: Introduction
 nav_order: 1
 ---
 #   Before Your Start
