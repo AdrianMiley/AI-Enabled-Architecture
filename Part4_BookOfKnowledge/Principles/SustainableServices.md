@@ -1,7 +1,7 @@
 ---
 title: Sustainable Services
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 3
 ---
 #   Sustainable Services

@@ -1,7 +1,7 @@
 ---
 title: Iterate Don't Procrastinate
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 12
 ---
 #   Iterate Don't Procrastinate

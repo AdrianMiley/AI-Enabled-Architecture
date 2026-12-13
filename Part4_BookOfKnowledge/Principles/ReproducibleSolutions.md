@@ -1,7 +1,7 @@
 ---
 title: Reproducible Solutions
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 4
 ---
 #   Reproducible Solutions

@@ -1,7 +1,7 @@
 ---
 title: Minimum Viable Product
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 14
 ---
 #   Minimum Viable Product (MVP)

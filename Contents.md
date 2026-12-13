@@ -40,32 +40,37 @@ This section provides a complete hierarchical set of links to each distinct page
 4. [Designing An Architecture Framework](Part3_DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
    1. [Before You Start](Part3_DesigningAnArchitecturalFramework/BeforeYouStart) 
    2. [The Initial Design Process](Part3_DesigningAnArchitecturalFramework/DesignProcess)
-   5. [Defining a Meta-Model]
+   5. [Products - Defining a Meta-Model]
       1. [Every Thing Is Some Thing]
       2. [Identification]
       3. [Relationships]
-   4. 
+   4. [] 
 5. [Book Of Knowledge](Part4_BookOfKnowledge/BookOfKnowledge)
-   4. [Principles](Part3_DesigningAnArchitecturalFramework/Principles/Principles)
-      2. [Prioritizing People](Part3_DesigningAnArchitecturalFramework/Principles/PrioritizingPeople)
-      3. [Sustainable Services](Part3_DesigningAnArchitecturalFramework/Principles/SustainableServices)
-      4. [Reproducible Solutions](Part3_DesigningAnArchitecturalFramework/Principles/ReproducibleSolutions)
-      5. [Minimized Maintenance](Part3_DesigningAnArchitecturalFramework/Principles/MinimizedMaintenance)
-      6. [Scalable Solutions](Part3_DesigningAnArchitecturalFramework/Principles/ScalableSolutions)
-      8. [Quick Good Cheap](Part3_DesigningAnArchitecturalFramework/Principles/FastGoodCheap)
-      9. [Evolution Not Revolution](Part3_DesigningAnArchitecturalFramework/Principles/EvolutionNotRevolution)  
-      10. [Just Good Enough](Part3_DesigningAnArchitecturalFramework/Principles/JustGoodEnough)
-      11. [You Ain't Gonna Need It](Part3_DesigningAnArchitecturalFramework/Principles/YouAintGonnaNeedIt)
-      12. [Iterate Don't Procrastinate](Part3_DesigningAnArchitecturalFramework/Principles/IterateDontProcrastinate)
-      13. [Keep It Simple, Stupid](Part3_DesigningAnArchitecturalFramework/Principles/KeepItSimple)
-      14. [Minimum Viable Product](Part3_DesigningAnArchitecturalFramework/Principles/MinimumViableProduct)
+   4. [Principles](Part4_BookOfKnowledge/Principles/Principles.md)
+      1. [Prioritizing People](Part4_BookOfKnowledge/Principles/PrioritizingPeople.md)
+      2. [Sustainable Services](Part4_BookOfKnowledge/Principles/SustainableServices.md)
+      3. [Reproducible Solutions](Part4_BookOfKnowledge/Principles/ReproducibleSolutions.md)
+      4. [Minimized Maintenance](Part4_BookOfKnowledge/Principles/MinimizedMaintenance.md)
+      5. [Scalable Solutions](Part4_BookOfKnowledge/Principles/ScalableSolutions.md)
+      6. [Quick Good Cheap](Part4_BookOfKnowledge/Principles/FastGoodCheap.md)
+      7. [Evolution Not Revolution](Part4_BookOfKnowledge/Principles/EvolutionNotRevolution.md)  
+      8. [Just Good Enough](Part4_BookOfKnowledge/Principles/JustGoodEnough.md)
+      9. [You Ain't Gonna Need It](Part4_BookOfKnowledge/Principles/YouAintGonnaNeedIt.md)
+      10. [Iterate Don't Procrastinate](Part4_BookOfKnowledge/Principles/IterateDontProcrastinate.md)
+      11. [Keep It Simple, Stupid](Part4_BookOfKnowledge/Principles/KeepItSimple.md)
+      12. [Minimum Viable Product](Part4_BookOfKnowledge/Principles/MinimumViableProduct.md)
    5. [Patterns](Part3_DesigningAnArchitecturalFramework/Patterns/Patterns)
+      1. [Transformation Patterns]
+      2. [Communication Patterns]
+      3. [Interface Patterns]
+      3. [Storage Patterns]
+   4. [Practices] 
+      1. [Importance Of Names](Part4_BookOfKnowledge/Practices/ImportanceOfNames.md)
 6. [Further Thoughts](Part5_FurtherThoughts/FurtherThoughts)
-   1. [If Not This Then What](Part5_FurtherThoughts/IfNotThis)
+   1. [If Not This Then What?](Part5_FurtherThoughts/IfNotThis)
    2. [Acqistition Of Knowledge](Part5_FurtherThoughts/AcqistitionOfKnowledge)
-   3. [Importance Of Names](Part5_FurtherThoughts/ImportanceOfNames)
    4. [Design Approaches](Part5_FurtherThoughts/DesignApproaches)
-   5. [Avoiding Mere Implementation Details](Part5_FurtherThoughts/ImplementationDetails)
+   5. [Avoiding Mere Implementation Detail](Part5_FurtherThoughts/ImplementationDetails)
 7. [Appendices](./Appendices/AppendicesSummary)
    1. [Acknowledgements](Appendices/Acknowledgements.md)
    2. [Wikipedia Knowledge Articles](./Appendices/WikipediaKnowledgeArticles)

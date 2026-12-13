@@ -1,6 +1,6 @@
 ---
 title: Design Principles
-parent: Designing An Architectural Framework 
+parent: Book Of Knowledge 
 layout: default
 nav_order: 3
 ---

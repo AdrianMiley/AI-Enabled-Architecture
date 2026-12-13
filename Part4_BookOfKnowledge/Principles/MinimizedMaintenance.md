@@ -1,7 +1,7 @@
 ---
 title: Minimized Maintenance
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 5
 ---
 #   Minimized Maintenance

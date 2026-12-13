@@ -1,7 +1,7 @@
 ---
 title: You Aint Gonna Need It
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 11
 ---
 #   You Aint Gonna Need It (YAGNI)

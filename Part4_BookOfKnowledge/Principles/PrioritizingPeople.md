@@ -1,7 +1,7 @@
 ---
 title: Prioritizing People
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 2
 ---
 #   Prioritizing People

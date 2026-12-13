@@ -1,7 +1,7 @@
 ---
 title: Just Good Enough
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 10
 ---
 #   Just Good Enough
@@ -29,4 +29,4 @@ This Design Principle is meant to counteract that conversation.
 "Just Good Enough" is complementary to the following other Design Principles:
 - [Keep It Simple](KeepItSimple.md)focuses on simplicity of design.
 - [Design For Change](DesignForChange.md) encourages creating systems that can easily adapt to future requirements without major rewrites.
-- [Minimum Viable Product](MinimumViableProduct) 
+- [Minimum Viable Product](MinimumViableProduct.md) 

@@ -1,7 +1,7 @@
 ---
 title: Scalable Solutions
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 6
 ---
 #   Scalable Solutions

@@ -1,7 +1,7 @@
 ---
 title: Evolution Not Revolution
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 9
 ---
 #   Evolution Not Revolution

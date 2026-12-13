@@ -1,7 +1,7 @@
 ---
 title: Fast, Good, Cheap
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 8
 ---
 #   Fast, Good, Cheap - Pick Any Two

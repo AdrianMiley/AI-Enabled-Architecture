@@ -1,7 +1,7 @@
 ---
 title: Design For Change
 layout: default
-parent: Principles
+parent: Book Of Knowledge
 nav_order: 7
 ---
 #   Design For Change
