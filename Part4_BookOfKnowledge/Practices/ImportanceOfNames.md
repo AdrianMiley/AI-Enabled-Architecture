@@ -1,6 +1,7 @@
 ---
 title: Importance Of Names
 parent: Book Of Knowledge
+layout: default
 nav_order: 3
 ---
 #   Importance Of Names

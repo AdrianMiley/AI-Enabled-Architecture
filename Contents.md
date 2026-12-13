@@ -44,7 +44,6 @@ This section provides a complete hierarchical set of links to each distinct page
       1. [Every Thing Is Some Thing]
       2. [Identification]
       3. [Relationships]
-   4. [] 
 5. [Book Of Knowledge](Part4_BookOfKnowledge/BookOfKnowledge)
    4. [Principles](Part4_BookOfKnowledge/Principles/Principles.md)
       1. [Prioritizing People](Part4_BookOfKnowledge/Principles/PrioritizingPeople.md)
