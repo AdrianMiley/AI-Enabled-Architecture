@@ -62,8 +62,10 @@ This section provides a complete hierarchical set of links to each distinct page
    5. [Patterns](Part3_DesigningAnArchitecturalFramework/Patterns/Patterns)
 6. [Further Thoughts](Part5_FurtherThoughts/FurtherThoughts)
    1. [If Not This Then What](Part5_FurtherThoughts/IfNotThis)
-   2. [Process Of Learning]
-   2. [Books of Knowledge](Part5_FurtherThoughts/BooksOfKnowledge)
+   2. [Acqistition Of Knowledge](Part5_FurtherThoughts/AcqistitionOfKnowledge)
+   3. [Importance Of Names](Part5_FurtherThoughts/ImportanceOfNames)
+   4. [Design Approaches](Part5_FurtherThoughts/DesignApproaches)
+   5. [Avoiding Mere Implementation Details](Part5_FurtherThoughts/ImplementationDetails)
 7. [Appendices](./Appendices/AppendicesSummary)
    1. [Acknowledgements](Appendices/Acknowledgements.md)
    2. [Wikipedia Knowledge Articles](./Appendices/WikipediaKnowledgeArticles)

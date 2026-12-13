@@ -1,12 +1,10 @@
 ---
-title: Patterns 
+title: What Are Patterns? 
 parent: What Is Architecture?
 layout: default
 nav_order: 5
 ---
-#   Patterns
-
-##  What Are Patterns?
+#   What Are Patterns?
 
 The term "Pattern" is usually attributed to Christopher Alexander who, in his co-authored book "A Pattern Language: Towns, Buildings, Constructioni", described the concept of having collections of "patterns", forming a Pattern Language, which can then be combined according to certain rules to provide solutions to larger and more complex problems.
 

@@ -1,6 +1,7 @@
 ---
 title: Acquisition of Knowledge
-parent: Unpublished
+parent: Further Thoughts
+nav_order: 2
 ---
 #   The Acquisition of Knowledge
 

@@ -27,19 +27,4 @@ So, given all that, what will be found here is not a fully featured Architectura
 
 Hopefully some of this is of use to someone else and if not then at least it will be of use to me as a reference for my own work.
 
-##  Repository Organization
-
-The repository is organized into several key directories to help users navigate and find relevant information easily. 
-Each directory focuses on a specific aspect of architecture, providing insights, best practices, and reusable solutions. 
-
-These are the main directories and their descriptions:
-
-| Directory                         | Description                                                              |
-|-----------------------------------|--------------------------------------------------------------------------|
-| [Patterns](Part3_DesigningAnArchitecturalFramework/Patterns/Patterns.md)     | reusable solutions to common architecture problems                       |
-| [Practices](Part2_ArchitectureForArchitecture/Practices/Practices.md)   | good behaviour                                                           |
-| [Principles](Part2_ArchitectureForArchitecture/Principles/Principles.md) | guiding rules and best practices for architecture development            |
-| [Processes](Part1_WhatIsArchitecture/ProcessesPages/Processes.md)   | different activities and tasks performed during the architecture process |
-| [Posts](Unpublished/Docs/index.md)            | Background reading hopefully explaining some of my thinking.             |
-
 [Contributing.md](Contributing.md)

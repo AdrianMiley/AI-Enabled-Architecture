@@ -1,8 +1,9 @@
 ---
-title: Untitled
-parent: Unpublished
+title: Design Apprioaches
+parent: Further Thoughts
+nav_order: 4
 ---
-#   Suitable Approaches
+#   Design Approaches
 
 When I first got into Information Technology, way back in the mists of time (the 1980s), most application development was focussed on Structured Systems Analysis and Design and, I hate to say it, Big Up-Front Design building Monolithic Applications.
 

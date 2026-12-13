@@ -1,6 +1,7 @@
 ---
-title: Untitled
-parent: Unpublished
+title: Importance Of Names
+parent: Further Thoughts
+nav_order: 3
 ---
 
 I had many conversations over the years about the importance of giving things meaningful names.
