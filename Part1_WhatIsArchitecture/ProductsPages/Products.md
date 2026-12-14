@@ -6,8 +6,9 @@ nav_order: 8
 ---
 #   What Are Products?
 
-**Products** define the various kinds of artifacts and deliverables produced during the architecture process.
+**Products** define the various kinds of artefacts and deliverables produced during the architecture process.
 
-From an architectural perspective Products are generally **Specifications** that use some kind of formal language such as UML to create testable statements of requirements that can be directly implemented by an Application Engineering Team.  
+In the context of Application Development the Product may be the Application itself or iot may be some specific Business Capability that the Application provides to the end-user.
 
-This is the purpose of a Meta-Model - to define the types of artifacts and deliverables that are produced during the architecture process and the significant details we need to captute about those artifacts in order to manage them effectively.
+From an architectural perspective Products are generally **Specifications** that use some kind of formal language (such as UML) to create testable statements of requirements that can be directly implemented by an Application Engineering Team.  
+
