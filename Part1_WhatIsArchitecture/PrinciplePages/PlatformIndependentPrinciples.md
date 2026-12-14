@@ -6,6 +6,8 @@ nav_order: 4
 ---
 # Platform Independent Principles
 
+Platform Independent Principles are Principles that do not rely on proprietary technology in order to be achieved.
+
 Enterprise Architecture is probably the one area of IT Architecture where Platform Independence is crucial because of how far up in the clouds it is. It needs to be that high-level in order to make sense of the overall picture of the enterprise.
 
 Being platform independent is a particularly difficult area to be objective about because like-minded people tend to gather together and, being like-minded, will have pretty similar views of the enterprise6 so it may not always be obvious within the group that a particular assertion is platform specific.
