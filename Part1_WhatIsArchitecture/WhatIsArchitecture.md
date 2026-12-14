@@ -20,7 +20,7 @@ The intent of ICT Architecture is to prevent this fragmentation by establishing 
 Beyond blueprints and diagrams, modern ICT architecture is also an ongoing practice of decision-making and trade-off management where every architectural choice involves balancing competing quality attributes—such as speed to market versus long-term maintainability, raw performance versus cloud cost, or open flexibility versus strict compliance. 
 
 Architects guide these choices through clear principles, reusable patterns, and collaborative practices like Architecture Decision Records (ADRs) and design reviews. Rather than acting as an ivory-tower bottleneck, effective architecture provides clear guardrails that empower engineering teams to move fast while maintaining system-wide coherence.
-Different [Architecture Roles](ArchitectRole.md) apply this discipline at varying levels according too the [Perspective](PerspectivePages/Perspectives) 
+Different [Architecture Roles](People.md) apply this discipline at varying levels according too the [Perspective](PerspectivePages/Perspectives) 
 
 Ultimately, good IT architecture is measured by how well it enables an organization to launch new capabilities faster, absorb regulatory or market shifts smoothly, and evolve its technology safely without jeopardizing the entire business whilst things are changing.
 
