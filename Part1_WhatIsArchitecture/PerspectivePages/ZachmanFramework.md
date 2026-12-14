@@ -1,6 +1,6 @@
 ---
 title: Zachman Framework
-parent: Perspectives
+parent: What Are Perspectives?
 layout: default
 nav_order: 1
 ---
