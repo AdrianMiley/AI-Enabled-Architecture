@@ -15,7 +15,7 @@ flowchart TB
         Practices[Define Practices]
     end
     Principles[Define Principles]
-    Prompts[Define Prompts]
+    Prompts[Develop Prompts]
 
     Perspectives --> Artefacts
     Products --> Patterns
@@ -26,7 +26,7 @@ flowchart TB
     Artefacts <--> Principles
 ```
 
-The first step in designing an Architectural Framework is to decide what Perspectives need to be supported by the Architectural Framework.
+The first step in designing an Architectural Framework is to decide what Perspectives need to be supported by the Architectural Framework being created.
 
 Once the Perspectives have been agreed the next step is to decide what Products are going to be produced and maintained as part of the Architecture.
 

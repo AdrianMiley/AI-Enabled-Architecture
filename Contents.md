@@ -20,30 +20,32 @@ This section provides a complete hierarchical set of links to each distinct page
    7. [What Are Processes?](Part1_WhatIsArchitecture/ProcessesPages/Processes)
    8. [What Are Products?](Part1_WhatIsArchitecture/ProductsPages/Products)
    9. [What Are Prompts?](Part1_WhatIsArchitecture/PromptsPages/Prompts)
-4. [Architecture For Architecture](Part2_ArchitectureForArchitecture/ArchitectureForArchitecture)
-   1. [Principles](Part2_ArchitectureForArchitecture/Principles/Principles)
-      1. [Architecture Is Source Code](Part2_ArchitectureForArchitecture/Principles/ArchitectureIsSourceCode)
-      2. [Architecture Is Business Data](Part2_ArchitectureForArchitecture/Principles/ArchitectureIsBusinessData)
-      3. [Architecture As Knowledge](Part2_ArchitectureForArchitecture/Principles/ArchitectureAsKnowledge)
-      3. [No Breaking Changes](Part2_ArchitectureForArchitecture/Principles/NoBreakingChanges)
-      4. [Design For Change](Part2_ArchitectureForArchitecture/Principles/DesignForChange)
-      5. [Reuse What Exists](Part2_ArchitectureForArchitecture/Principles/ReuseWhatExists)
-      6. [Versioned Over Time](Part2_ArchitectureForArchitecture/Principles/VersionedOverTime)
-   2. [Processes](Part1_WhatIsArchitecture/ProcessesPages/Processes.md)
-      1. [Impact Analysis](Part2_ArchitectureForArchitecture/Processes/ImpactAnalysis)
-      2. [Architecture Review](Part2_ArchitectureForArchitecture/Processes/ArchitectureReview)
-   3. [Practices](Part2_ArchitectureForArchitecture/Practices/Practices) 
-      1. [Maintaining a Glossary Of Terms]
-      3. [Natural Language Specifications]
-   3. [Patterns](Part1_WhatIsArchitecture/PatternsPages/Patterns.md)
-   4. [Prompts](Part2_ArchitectureForArchitecture/prompts/Prompts)
-4. [Designing An Architecture Framework](Part3_DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
-   1. [Before You Start](Part3_DesigningAnArchitecturalFramework/BeforeYouStart) 
-   2. [The Initial Design Process](Part3_DesigningAnArchitecturalFramework/DesignProcess)
+   10. [Glossary of Terms](Part1_WhatIsArchitecture/Glossary)
+3. [Designing An Architecture Framework](Part2_DesigningAnArchitecturalFramework/DesigningAnArchitecturalFramework)
+   1. [Before You Start](Part2_DesigningAnArchitecturalFramework/BeforeYouStart) 
+   2. [The Initial Design Process](Part2_DesigningAnArchitecturalFramework/DesignProcess)
+   3. [Root Business Entities](Part2_DesigningAnArchitecturalFramework/RootBusinessEntities)
    5. [Products - Defining a Meta-Model]
       1. [Every Thing Is Some Thing]
       2. [Identification]
       3. [Relationships]
+4. [Architecture For Architecture](Part3_ArchitectureForArchitecture/ArchitectureForArchitecture)
+   1. [Principles](Part3_ArchitectureForArchitecture/Principles/Principles)
+      1. [Architecture Is Source Code](Part3_ArchitectureForArchitecture/Principles/ArchitectureIsSourceCode)
+      2. [Architecture Is Business Data](Part3_ArchitectureForArchitecture/Principles/ArchitectureIsBusinessData)
+      3. [Architecture As Knowledge](Part3_ArchitectureForArchitecture/Principles/ArchitectureAsKnowledge)
+      3. [No Breaking Changes](Part3_ArchitectureForArchitecture/Principles/NoBreakingChanges)
+      4. [Design For Change](Part3_ArchitectureForArchitecture/Principles/DesignForChange)
+      5. [Reuse What Exists](Part3_ArchitectureForArchitecture/Principles/ReuseWhatExists)
+      6. [Versioned Over Time](Part3_ArchitectureForArchitecture/Principles/VersionedOverTime)
+   2. [Processes](Part1_WhatIsArchitecture/ProcessesPages/Processes.md)
+      1. [Impact Analysis](Part3_ArchitectureForArchitecture/Processes/ImpactAnalysis)
+      2. [Architecture Review](Part3_ArchitectureForArchitecture/Processes/ArchitectureReview)
+   3. [Practices](Part3_ArchitectureForArchitecture/Practices/Practices) 
+      1. [Maintaining a Glossary Of Terms]
+      3. [Natural Language Specifications]
+   3. [Patterns](Part1_WhatIsArchitecture/PatternsPages/Patterns.md)
+   4. [Prompts](Part3_ArchitectureForArchitecture/Prompts/Prompts)
 5. [Book Of Knowledge](Part4_BookOfKnowledge/BookOfKnowledge)
    4. [Principles](Part4_BookOfKnowledge/Principles/Principles.md)
       1. [Prioritizing People](Part4_BookOfKnowledge/Principles/PrioritizingPeople.md)
@@ -58,7 +60,7 @@ This section provides a complete hierarchical set of links to each distinct page
       10. [Iterate Don't Procrastinate](Part4_BookOfKnowledge/Principles/IterateDontProcrastinate.md)
       11. [Keep It Simple, Stupid](Part4_BookOfKnowledge/Principles/KeepItSimple.md)
       12. [Minimum Viable Product](Part4_BookOfKnowledge/Principles/MinimumViableProduct.md)
-   5. [Patterns](Part3_DesigningAnArchitecturalFramework/Patterns/Patterns)
+   5. [Patterns](Part2_DesigningAnArchitecturalFramework/Patterns/Patterns)
       1. [Transformation Patterns]
       2. [Communication Patterns]
       3. [Interface Patterns]

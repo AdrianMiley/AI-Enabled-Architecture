@@ -1,11 +1,10 @@
 ---
-title: Architecture As Code
+title: Architecture Is Source Code
 parent: Principles
 layout: default
 nav_order: 0
 ---
-
-#   Architecture As Code
+#   Architecture Is Source Code
 
 Architecture as Code (AaC) is the practice of defining, managing, and enforcing application architecture using machine-readable, version-controlled code rather than static diagrams. 
 
@@ -17,11 +16,10 @@ This is important because I've always considered the tendency to produce "_prett
 
 It enables automated governance through "fitness functions"—automated tests for architectural constraints—ensuring that structural design (e.g., coupling, bounded contexts) is consistent, documented, and testable.
 
-Key aspects of Architecture as Code include:
+Key aspects of "Architecture Is Source Code" include:
 - Version Control & Collaboration: Architectural definitions are stored in repositories (like Git), allowing for tracking, branching, and rolling back changes just like application code.
 - Executable Governance: Use automated, actionable fitness functions to validate architectural characteristics, such as scalability or security.
 - Documentation-as-Code: Models, diagrams, and specifications are generated directly from source artifacts, ensuring documentation is up-to-date.
 - Tooling: Examples include ArcUnit for Java, Structurizr, and Archimate for modeling.
 
 Benefits include faster, more accurate, and more consistent architectural changes across development lifecycles, and improved collaboration between developers and architects.
-
