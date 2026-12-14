@@ -8,8 +8,9 @@ nav_order: 1
 This section provides a complete hierarchical set of links to each distinct page in order to provide quick navigation to a specific document.   
 
 1. Contents (this section)
-2. [Introduction](Part0_Introduction/IntroductionSummary)
-   2. [Using Artificial Intelligence](Part0_Introduction/UsingArtficialIntelligence)
+2. [Introduction](Part0_Introduction/Introduction)
+   2. [About This Book](Part0_Introduction/AboutThisBook)
+   3. [Using Artificial Intelligence](Part0_Introduction/UsingArtficialIntelligence)
 3. [What Is Architecture?](Part1_WhatIsArchitecture/WhatIsArchitecture)
    1. [Architecture Or Design?](Part1_WhatIsArchitecture/ArchitectureOrDesign)
    2. [Architect Roles](Part1_WhatIsArchitecture/People)
