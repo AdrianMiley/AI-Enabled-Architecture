@@ -1,7 +1,7 @@
 ---
 title: What Is Architecture?
 layout: default
-parent: Introduction
+parent: Overview
 nav_order: 1
 ---
 #   What Is Architecture?
