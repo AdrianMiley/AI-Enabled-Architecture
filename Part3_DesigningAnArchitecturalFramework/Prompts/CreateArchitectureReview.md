@@ -6,7 +6,7 @@ nav_order: 4
 ---
 # Create Architecture Review
 
-Create or update `Part3_ArchitectureForArchitecture/Processes/ArchitectureReview.md` to describe the Architectural Review process. Use the repository's existing Markdown and front-matter conventions, and write for architecture reviewers and delivery teams.
+Create or update `../../Part4_Examples` to describe the Architectural Review process. Use the repository's existing Markdown and front-matter conventions, and write for architecture reviewers and delivery teams.
 
 Include:
 

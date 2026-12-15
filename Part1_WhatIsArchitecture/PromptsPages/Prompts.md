@@ -21,7 +21,7 @@ Alternatively, the following Prompt...
 > The Mermaid diagram should be embedded within a Markdown file and placed in the appropriate Part3 folder.
 > The Root Business Entity should be stereotyped as Business Entity (not Root Aggregate).
 
-... created the [Root Business Entities Class Model](../../Part2_DesigningAnArchitecturalFramework/RootBusinessEntities) artefact in the "*Architecture For Architecture*" sections.
+... created the [Root Business Entities Class Model](../../Part3_DesigningAnArchitecturalFramework/RootBusinessEntities) artefact in the "*Architecture For Architecture*" sections.
 
 Given that AI is effectively a surrogate person and can assume any definable persona the Prompts become and effective way of providing natural language instructions on how to complete a task.
 

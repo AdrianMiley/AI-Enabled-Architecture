@@ -73,4 +73,4 @@ The documents below are the review's working inputs and outputs. They can be exi
 
 ---
 
-This file was generated using the [Create Architecture Review prompt](../../Part2_DesigningAnArchitecturalFramework/Prompts/CreateArchitectureReview.md).
+This file was generated using the [Create Architecture Review prompt](../../Part3_DesigningAnArchitecturalFramework/Prompts/CreateArchitectureReview.md).

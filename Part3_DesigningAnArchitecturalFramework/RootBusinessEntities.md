@@ -98,4 +98,4 @@ The relationships are references between candidate aggregate roots, not claims t
 
 ---
 
-This file was generated using the [Create Root Business Entities prompt](../Part3_ArchitectureForArchitecture/Prompts/CreateRootBusinessEntities.md).
+This file was generated using the [Create Root Business Entities prompt](../Part4_Examples/Prompts/CreateRootBusinessEntities.md).

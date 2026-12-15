@@ -70,4 +70,4 @@ nav_order: 10
 
 ---
 
-This file was generated using the [Create a Part 1 Glossary prompt](../Part3_ArchitectureForArchitecture/Prompts/CreateGlossary.md).
+This file was generated using the [Create a Part 1 Glossary prompt](../Part4_Examples/Prompts/CreateGlossary.md).

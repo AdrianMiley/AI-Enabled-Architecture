@@ -6,7 +6,7 @@ nav_order: 9
 ---
 #   Using Artificial Intelligence
 
-As mentioned in the [About This Book](AboutThisBook.md) section it uses a lot of Generative-AI in some of the sections but that is because the subject of the book itself is the use of Artificial Intelligence to produce and maintain all the Architectural Artefacts that would normally be expected to exist in an Architecture Framework.
+As mentioned in the [About This Book](../Part0_Introduction/Introduction) section this book uses a lot of Generative-AI in some of the sections but that is because the subject of the book itself is the use of Artificial Intelligence to produce and maintain all the Architectural Artefacts that would normally be expected to exist in an Architecture Framework.
 
 This is just forward engineering which I've been doing for 30+ years to once extent or another and, like all other Model Driven Development approaches, generative-AI is just another tool to improve time to market.
 
