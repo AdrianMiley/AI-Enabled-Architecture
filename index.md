@@ -16,9 +16,9 @@ Coupled with those Architecture Frameworks are dozens of Application Frameworks,
 
 Plus there are literally 1000's of individual "**Code Generation**" tools designed to convert some specification written in one language into an equivalent specification written in another language. 
 
-When all brought together all of these Frameworks, Code Generators and Development Tools form an incredibly rich ecosystem fdor building just about any kind of Application.
+When brought together all of these Frameworks, Code Generators and Development Tools form an incredibly rich ecosystem fdor building just about any kind of Application.
 
-One of  the problems with the existing solutions is that most of them are not interoperable and, in many cases, produce inconsistent results when thesame input specification is transformed to a particular target language and back again using different tools.
+Unfortunately one of  the problems with the existing solutions is that most of them are not interoperable and, in many cases, produce inconsistent results when thesame input specification is transformed to a particular target language and back again using different tools.
 This is not a problem when the tools are selected and applied to an individual Application build but are a significant problem when trying to implement and integrate multiple Applications that might be built on wildly different technologies.  
 
 Building a universal Model Engineering Platform that can support the multiple targets requirement of Enterprise Architecture is difficult and requires a lot of Time, Money and Effort.
