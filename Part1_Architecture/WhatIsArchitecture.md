@@ -32,6 +32,7 @@ However, many of the artefacts defined in these frameworks are predominantly man
 
 As many, many other people have previously noted, IT Architecture is predominantly a collection of rules and patterns that an Architect has applied to solve a particular problem.
 This is the real Architectural Framework and at the root of all these Architecture Frameworks are some common concepts commonly referred to as "_The Pillars or 'P's' 's of Architecture_" (it's unclear who first used this term) which are...
+-  **Purpose**
 -  **[Perspectives](PerspectivePages/Perspectives)** - Different views of the architecture from different stakeholder roles
 -  **[Patterns](PatternsPages/Patterns)** define reusable solutions to common architecture problems
 -  **[Principles](PrinciplePages/Principles)** define guiding rules that the developed solution should conform to
@@ -43,11 +44,16 @@ In the world of AI, particularly Generative-AI, I would now also add "**[Prompts
 
 ##  What Architecture Is Not
 
-As well as defing what Architecture is it's also important to define what it is not (applying the "_separation of concerns_" principle) 
+As well as defining what Architecture is it's also important to define what it is not (applying the "_separation of concerns_" principle) 
 there are other P's that could be included e.g. Plans, People, Platforms, Parts etc. but these I think are predominantly the focus of other disciplines rather than being part of the Architecture itself.
 For example...
 - **Plans** in particular tend to be produce by Architects but are really Project Management topics and dictated by the development approach being taken. The Plan shoudl really only dictate when something is done but not what is being done or how it will be done.
-- **Platforms** are, of course, also very important but they tend to be more relevant at the Technical Architecture level rather than the Application Architecture level and do not (or should not) change what an application does and the outcomes it produces.
-- **People**
+- **Platforms** cover specific proprietary Technology Platforms such as Amazon Web Services, Microsoft Azure, Databricks and such like. 
+Although these have their own "Architectures" they tend to be very product specific using their own platform specific language. 
+Platforms are, of course, very important but they tend to be more relevant to the Development Engineers (and poosibly a Solution Architect) than the Application Architecture itself. The specific Technology Platform should not change what an application does and the outcomes it produces.
+- **People** usually means individual people who are involved in managing a Project which is an Organizational issue and subject to staff changes. People are distinctly separate from the Roles that are primarily defined in Processes and *may not be People at all*.  
+- **Parts** are really just some kind of **Product** and it's a design decision to decide whether a particular Application will be designed and deployed as a single whole or as a set of Components ("*the Parts of the Whole*") individually maintained and released independently from each other.
+- **Policies** are a sub-set of **Principles** specifically defined by a regulatory environment e.g. "*GDPR Applies*" is a Principle backed up by legislation. In essence Policies can be dealt with as "Must Have" Principles. Whether legislation, and the related Policies, subsequently change is beyond the control of Architecture but introduction of the appropriate Principles is what is being managed within the Architectural Framework. 
 
-Consequently, as all of these are better defined elsewhere and the choices made for each of them should not actually affect the Architecture itself then I think it's reasonable to place t5hem out of scope. 
+Consequently, as all of these (and others) are better defined elsewhere and the choices made for each of them should not actually affect the Architecture itself then I think it's reasonable to place t5hem out of scope. 
+

@@ -6,7 +6,7 @@ nav_order: 3
 ---
 # Root Business Entities
 
-Domain-Driven Design uses entities to represent concepts with identity and an aggregate root to define a consistency boundary. The following candidate roots model the architecture-framework domain described in [What Is Architecture?](../Part1_WhatIsArchitecture/WhatIsArchitecture.md), including its [perspectives](../Part1_WhatIsArchitecture/PerspectivePages/Perspectives.md), [principles](../Part1_WhatIsArchitecture/PrinciplePages/Principles.md), [patterns](../Part1_WhatIsArchitecture/PatternsPages/Patterns.md), [practices](../Part1_WhatIsArchitecture/PracticesPages/Practices.md), [processes](../Part1_WhatIsArchitecture/ProcessesPages/Processes.md), [products](../Part1_WhatIsArchitecture/ProductsPages/Products.md), and [prompts](../Part1_WhatIsArchitecture/PromptsPages/Prompts.md).
+Domain-Driven Design uses entities to represent concepts with identity and an aggregate root to define a consistency boundary. The following candidate roots model the architecture-framework domain described in [What Is Architecture?](../Part1_Architecture/WhatIsArchitecture.md), including its [perspectives](../Part1_Architecture/PerspectivePages/Perspectives.md), [principles](../Part1_Architecture/PrinciplePages/Principles.md), [patterns](../Part1_Architecture/PatternsPages/Patterns.md), [practices](../Part1_Architecture/PracticesPages/Practices.md), [processes](../Part1_Architecture/ProcessesPages/Processes.md), [products](../Part1_Architecture/ProductsPages/Products.md), and [prompts](../Part1_Architecture/PromptsPages/Prompts.md).
 
 ```mermaid
 classDiagram

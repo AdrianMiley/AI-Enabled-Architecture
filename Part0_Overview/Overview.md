@@ -7,11 +7,12 @@ nav_order: 2
 
 This book is the result of decades of working in the ICT Architecture domain and much of it is based on work that I have previously published elsewhere but updated of using Generative-AI to produce and maintain
 
+Overview
 **What is Architecture and Design**
 **What is Model Driven Engineering**
 **What is Generative Artificial Intelligence**
 
-[Part 1 "Architecture"](../Part1_WhatIsArchitecture/WhatIsArchitecture) is mostly based on a series of **Objective Architecture** articles I wrote back in the late-2000's for TDAN.com.
+[Part 1 "Architecture"](../Part1_Architecture/WhatIsArchitecture) is mostly based on a series of **Objective Architecture** articles I wrote back in the late-2000's for TDAN.com.
 
 [Part 2 "Model Driven Engineering?"](../Part2_ModelDrivenEngineering/ModelDrivenEngineering)
 
