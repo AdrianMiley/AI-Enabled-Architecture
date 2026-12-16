@@ -17,10 +17,10 @@ However, many of the artefacts defined in these frameworks are predominantly man
 
 As many, many other people have previously noted, IT Architecture is predominantly a collection of rules and patterns that an Architect has applied to solve a particular problem.
 This is the real Architectural Framework and at the root of all these Architecture Frameworks are some common concepts commonly referred to as "_The P's of Architecture_" (it's unclear who first used this term) which are...
--  **[Perspectives.md](../Part1_WhatIsArchitecture/PerspectivePages/Perspectives.md)** - Different views of the architecture from different stakeholder roles
--  **[Patterns](../Part1_WhatIsArchitecture/PatternsPages/Patterns.md)** define reusable solutions to common architecture problems
+-  **[Perspectives.md](../Part1_Architecture/PerspectivePages/Perspectives.md)** - Different views of the architecture from different stakeholder roles
+-  **[Patterns](../Part1_Architecture/PatternsPages/Patterns.md)** define reusable solutions to common architecture problems
 -  **[Principles](Principles/Principles)** define guiding rules that the developed solution should conform to
 -  **[Practices](Practices/Practices)** define best practices and quality standards that should be applied to the solution
--  **[Processes](../Part1_WhatIsArchitecture/ProcessesPages/Processes.md)** define the various activities and tasks performed during the architecture process
--  **[Products](../Part1_WhatIsArchitecture/ProductsPages/Products.md)** define the various kinds of artifacts and deliverables created as oputputs from the architecture processes
+-  **[Processes](../Part1_Architecture/ProcessesPages/Processes.md)** define the various activities and tasks performed during the architecture process
+-  **[Products](../Part1_Architecture/ProductsPages/Products.md)** define the various kinds of artifacts and deliverables created as oputputs from the architecture processes
 
