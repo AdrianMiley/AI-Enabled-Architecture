@@ -1,7 +1,7 @@
 ---
 title: Architecture Purpose
 parent: What Is Architecture?
-layout: Default
+layout: default
 nav_order: 0
 ---
 ##  What Is The Purpose?
