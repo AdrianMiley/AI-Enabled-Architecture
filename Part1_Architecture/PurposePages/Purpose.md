@@ -27,8 +27,20 @@ However, irrespective of the initiation source the Purpose should contain approx
 
 Of course, not all of these may be known in advance and may evolve as business requirement change so, like any other part of an Architecture or Development Framework, the Prupose may also change over time. 
 
-#   How multiple Purposes fit together
+##  Before You Start
+
+##   How multiple Purposes fit together
 
 Think of them as nesting rather than competing: a program sets the strategic umbrella, product definitions keep the actual offering coherent for customers, and PIDs keep each discrete build or migration on track. 
 In smaller teams or agile setups, you'll often see lightweight versions (or a PRD + brief charter) instead of heavy formal documents.
 
+##  What not to include
+
+Although it's tempting to include a lot of technical detail in the Purpose document such as technology used, repository structure and details on how to maintain the contents it's better to exclude this detail.
+
+It's fair enough to mention that an application manages Relational Data (which presumably means on RDBMS is going to be used) but few people will need to know whether Oracle, DB2, MySQL or any of the other mainline relational database solutions is the underlying database technology. 
+In many cases, with the various data Access Libraries that are available in most Technology Platforms, these decisions are both irrelevant to most people reading through the Purpose and could even change over time.  
+
+Technical implementation information, in particular, should be kept elsewhere in a "build configuration" if it's likely to change over time.
+
+With the increased use of Response Augmented Generative AI (RAG-AI) 
